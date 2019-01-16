@@ -1,6 +1,6 @@
 ShellCore Command Remastered will (probably) have three phases of development- A Prototype phase where large features are added and greatly refined from very rough beginnings, an Alpha phase where these features are implemented to create actual gameplay, and a Beta phase to iron things out and add polish.  
 
-The version numbering system consists of three digits (in an X.X.X format) alongside a suffix (-proto, -alpha, -beta etc.) that create the full version name. The most significant digit is used to signify a large change. (compared to other changes on that stage of development) The next most significant digit is used to signify a major refinement to already-existing features that greatly improve their usability. Finally, the last digit is used to signify meta-changes and bug-fixing revisions.  
+The release numbering system consists of three digits (in an X.X.X format) alongside a suffix (-proto, -alpha, -beta etc.) that create the full version name. The most significant digit is used to signify a large change. (compared to other changes on that stage of development) The next most significant digit is used to signify a major refinement to already-existing features that greatly improve their usability. Finally, the last digit is used to signify meta-changes and bug-fixing revisions.  
 
 ShellCore Command Remastered is currently in the **Prototype** phase. The last published release was **1.0.0-proto**. The next release will be labelled **1.1.0-proto**.  
 

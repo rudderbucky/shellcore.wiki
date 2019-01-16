@@ -4,25 +4,30 @@ The version numbering system consists of three digits (in an X.X.X format) along
 
 ShellCore Command Remastered is currently in the **Prototype** phase. The last published version was **1.0.0-proto**. The next version will be labelled **1.1.0-proto**.  
 
-Roadmap Goals (NOT EXHAUSTIVE):
 
-Prototype
+***
 
-v1.1.0-proto:
-AI refinements  
+#  Roadmap Goals (NOT EXHAUSTIVE):  
 
-Later versions:
-A full map that displays all sectors in game
-Save states
-Ship builder
-Shops
-Tasks
-Our own new concepts
-Final sprite additions
+## Prototype
 
-Alpha
-Game layout
+### v1.1.0-proto:
+* AI refinements  
 
-Beta
-Bugfixing
+### Later versions:
+* A full map that displays all sectors in game
+* Save states
+* Ship builder
+* Shops
+* Tasks
+* Our own new concepts
+* Final sprite additions
+
+## Alpha
+
+* Game layout
+
+## Beta
+
+* Bugfixing
 

@@ -22,6 +22,7 @@ ShellCore Command Remastered is currently in the **Prototype** phase. The last p
 * Tasks
 * Our own new concepts
 * Final sprite additions
+* Ability Tiers
 
 ## Alpha
 

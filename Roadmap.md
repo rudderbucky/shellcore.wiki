@@ -14,15 +14,21 @@ ShellCore Command Remastered is currently in the **Prototype** phase. The last p
 ### v1.1.0-proto:
 * AI refinements  
 
+### v2.0.0-proto:
+* More AI refinements
+* Save states
+* Ship builder and Sector Creator ShellCore JSON integration
+* All parts in the original game
+* More abilities
+* Ability Tiers  
+
 ### Later versions:
 * A full map that displays all sectors in game
-* Save states
-* Ship builder
 * Shops
 * Tasks
 * Our own new concepts
 * Final sprite additions
-* Ability Tiers
+
 
 ## Alpha
 

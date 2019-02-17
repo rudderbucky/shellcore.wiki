@@ -7,7 +7,7 @@ ShellCore Command Remastered is currently in the **Prototype** phase. The last p
 
 ***
 
-#  Roadmap Goals (NOT EXHAUSTIVE):  
+#  Roadmap Goals and release additions (NOT EXHAUSTIVE):  
 
 ## Prototype
 

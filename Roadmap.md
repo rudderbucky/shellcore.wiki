@@ -27,6 +27,7 @@ ShellCore Command Remastered is currently in the **Prototype** phase. The last p
 TEMPORARY: 
 * Switched the shell of new shellcores to the third tier to facilitate the Drone Workshop competition.
 * Added a JSON importer to ship builder to facilitate the Drone Workshop competition. Just give it ship JSON (you can get ship JSON from the associated button in the ship builder) and it will construct the ship for you. Bug reports for this feature are not necessary since it is temporary.  
+
 NOTICE: Saves from version 2.0.0 may not work correctly, reports are not necessary since this is to be expected of prototype versions. Create new saves every time you play a new prototype version. The save screen displays which version every save was made in.
 
 PERMANENT:

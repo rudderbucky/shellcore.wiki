@@ -32,6 +32,7 @@ NOTICE: Saves from version 2.0.0 may not work correctly, reports are not necessa
 
 PERMANENT:
 * Bugfixes
+* Fixed Ship Builder part display issues
 * Added the Trader
 * Added dialogue box interaction as well as associated sounds
 * Added a status menu (press E) which contains a map of sectors and some other stats (currently not complete)

@@ -25,8 +25,8 @@ Each blueprint will contain one unchangeable core, which is based off of one of 
 * Strike Drone- Weapons only cost 60% of their original energy costs
 * Light Drone- Parts only convey 60% of their original weight to the blueprint
 * Gun Drone- Weapon cooldowns on this drone are reduced by 40%
-* Counter Drone- 25% of shell damage dealt to this drone is reflected back to its dealer
-* Torpedo Drone- Any weapon attached to this drone can attack ground stations and units as well
+* Counter Drone- Weapons deal 75% more damage against other drones
+* Torpedo Drone- Any weapon attached to this drone can attack _only_ ground stations and units
 * Heavy Drone- Inherent core regeneration of 20 core per second  
 
 Feel free to give me your suggestions on these core characteristics.

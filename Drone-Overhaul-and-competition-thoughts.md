@@ -21,7 +21,7 @@ From here, there are two questions that come to mind- What in particular would d
 Each blueprint will contain one unchangeable core, which is based off of one of the eight drones. Cores themselves convey some special characteristics to their blueprints- they all boost regeneration and max shell/core/energy differently and have different masses, but they also each have one **unique characteristic**. My (tentative) ideas for what they will be are displayed below for each drone core type.
 
 * Mini Drone- Free cannon
-* Worker Drone- Tractor beam and auto-collection AI
+* Worker Drone- Free tractor beam and auto-collection AI
 * Strike Drone- Weapons only cost 60% of their original energy costs
 * Light Drone- Parts only convey 60% of their original weight to the blueprint
 * Gun Drone- Weapon cooldowns on this drone are reduced by 40%

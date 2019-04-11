@@ -17,3 +17,35 @@ Now, how would that work? My idea is to have each drone-spawning part contain an
 From here, there are two questions that come to mind- What in particular would differentiate these frameworks and make them hold their original drones' concepts in spirit, and how we are going to be able to edit these blueprints to create original designs. They will each need their own sections so have fun reading it all.
 
 # Drone blueprints and cores
+
+Each blueprint will contain one unchangeable core, which is based off of one of the eight drones. Cores themselves convey some special characteristics to their blueprints- they all boost regeneration and max shell/core/energy differently and have different masses, but they also each have one **unique characteristic**. My (tentative) ideas for what they will be are displayed below for each drone core type.
+
+* Mini Drone- Free cannon
+* Worker Drone- Tractor beam and auto-collection AI
+* Strike Drone- Weapons only cost 60% of their original energy costs
+* Light Drone- Parts only convey 60% of their original weight to the blueprint
+* Gun Drone- Weapon cooldowns on this drone are reduced by 40%
+* Counter Drone- 25% of shell damage dealt to this drone is reflected back to its dealer
+* Torpedo Drone- Any weapon attached to this drone can attack ground stations and units as well
+* Heavy Drone- Inherent core regeneration of 20 core per second  
+
+Feel free to give me your suggestions on these core characteristics.
+
+In addition, each core will have a different maximum number of total parts- Mini and Worker cores can hold 2 parts (out of their original 0), Strike, Light, Gun and Counter cores can hold 4 (out of their original 2), Torpedo cores can hold 6 (out of their original 2) and Heavy cores can hold 8 (out of their original 5). To balance out discrepancies, you can only find Mini and Worker cores on small parts, Strike, Light, Gun and Counter cores on medium parts, and Heavy and Torpedo cores on large parts. Also, each of the spawn abilities associated with these cores will have appropriate cooldowns and energy costs.  
+
+Finally, none of these cores will likely be able to hold parts above the small size, but I'm happy to hear reasoning behind allowing medium and large parts on drone cores. I think placing this constraint adds value to small parts even after your core can handle larger parts, plus it allows sufficiently sized ShellCores to destroy any kind of drone, as they should be able to. It also adds an additional challenge of choosing the best parts and maximizing the effectiveness of the ability ranks you have, rather than just spamming Missile or Beam 3s. For obvious reasons, you also won't be able to place other drone spawning parts on any drone core.  
+
+# Editing blueprints
+
+There'll need to be some way to change drone blueprints and their parts to what you desire them to be. My idea for this is to add another station, just like Yards, Traders, and Core Upgraders, and it will be called the **Drone Workshop**. I don't have a concrete idea of how the interface will look like, but it will likely have two sections to it- A pre-selection phase where the inventory list and your ship display highlights only those parts with a drone spawning ability, and a post-selection phase where you can place valid parts on your selected blueprint.  
+
+In the pre-selection phase there will also be a possible option to copy blueprints from one part to another, as long as you have enough parts. There will also be drone blueprint presets just like with the Yard, which you can apply to any drone blueprint regardless of their cores. I've realized after making the Ship Builder that I can only give you the functionalities that I will implement since a picture would likely not hold any value since my ideas constantly change while working on interface displays, and as such, I can only give you a picture once I've started working on the interface.  
+
+I've also mentioned a competition on the Discord server. This competition will be on designing how the Drone Workshop looks in the game! If you've noticed from version 2.1.0-proto onwards (including possible bugfixes but before version 3.0.0) your core now looks like a tier 3 core, this is to reflect the Drone Workshop's core so you can have a better idea of what you want it to look like. The Drone Workshop should fit in with the other stations in-game, so use small and medium parts sparingly and ensure that your design is symmetric.  
+
+Submit your design on the ShellCore Command Discord with a screenshot and your ship's JSON (copy paste the text given from the Ship Builder into notepad and upload that on Discord). A month after this announcement all submissions will be voted on somehow by everyone (you will be able to vote on more than one). If there is a tie, we will vote on the tied submissions again (this time, you will only be able to vote on one). Third and second places will have their stations in the game as NPCs, while first place's submission will be used as the final design for the Drone Workshop!  
+
+(Ormanus, Sbert and I reserve the right to deny any of these submissions their prices regardless of the number of votes they have. We most likely won't use it, but this is just in case we really, really don't like the prize-winner entries.)  
+
+Once again, thank you for testing, playing, and following ShellCore Command Remastered!
+

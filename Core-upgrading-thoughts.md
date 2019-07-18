@@ -24,7 +24,7 @@ Ormanus and I propose the concept of reputation, where completing different task
 This also adds new grounds for working with different factions- indeed, at the end of episode 2 you were asked to pick a side between the green and red factions. Perhaps different factions will allow you to upgrade your core differently. Speaking of differences, read on to an addition we are considering to core upgrading.
 
 # Perks
-We propose the idea of conferring additional active abilities with every core upgrade, called Perks. These abilities will be different to the "Main bullet" because they won't be weapons, but rather very short buffs which are unbelievably powerful, with extremely large cooldowns. Here are a couple ideas:
+We propose the idea of conferring additional active abilities with every core upgrade, called Perks. These abilities will be different to the "Main bullet" because they won't be weapons, but rather very short buffs which are unbelievably powerful, with extremely large cooldowns (think 2-3 minutes). Here are a couple ideas:
 
 * Your ShellCore uses no energy for 3 seconds, regardless of how many abilities you activate.
 * Your ShellCore is completely immune to damage for 3 seconds, but can fire its own weapons.

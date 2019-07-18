@@ -1,4 +1,4 @@
-![ShellCore Command Remastered Core Upgrading](https://i.ibb.co/ypczgkt/coreupgrading.png)
+![ShellCore Command Remastered Core Upgrading](https://i.ibb.co/C2PNw3J/coreupgrading.png)
 
 This page will cover my intentions on how core upgrading will work in ShellCore Command Remastered.
 

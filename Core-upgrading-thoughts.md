@@ -26,7 +26,7 @@ We propose the idea of conferring additional active abilities with every shell u
 
 * Your ShellCore uses no energy for 3 seconds, regardless of how many abilities you activate.
 * Your ShellCore is completely immune to damage for 3 seconds, but can fire its own weapons.
-* Your ShellCore receives 100 power instead of 20 for collecting one power orb for 10 seconds.
+* Your ShellCore receives 100 power instead of 20 from collecting power orbs for 10 seconds.
 * Your ShellCore's weapons can attack any entity of other factions regardless of terrain or unit type for 10 seconds.
 * Your ShellCore will automatically face your targeted enemy for 15 seconds.
 

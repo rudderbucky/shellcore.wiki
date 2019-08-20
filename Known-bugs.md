@@ -2,7 +2,6 @@ Now that prototyping is almost complete we can't just use the excuse of super-ea
 
 # URGENT
 # IMPORTANT
-* Worker drones stop tractoring once you command them to move somewhere (hard)
 * AI doesn't benefit from passives (medium)
 # MINOR
 * Beam shooters will aim slightly off since they are angled towards the enemy core but technically attack parts (medium)
